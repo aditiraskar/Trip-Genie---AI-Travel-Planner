@@ -1,0 +1,6 @@
+{
+  "name": "TripGenie – AI Travel Planner",
+  "description": "AI-powered personalized travel itinerary planner with interactive maps, verified places, route visualization, and itemized budget estimation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
